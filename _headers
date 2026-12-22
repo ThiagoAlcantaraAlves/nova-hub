@@ -1,0 +1,7 @@
+# Cabeçalhos anti-iframe. Hosts que leem este arquivo (Cloudflare Pages, Netlify)
+# aplicam as regras abaixo. A hospedagem atual do Lovable ignora public/_headers;
+# no domínio ao vivo os cabeçalhos HTTP precisam ser injetados no proxy (Cloudflare).
+# O SPA e as páginas HTML públicas também recusam iframe estranho via JavaScript.
+/*
+  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy: frame-ancestors 'self' https://*.lovable.app https://*.lovable.dev https://lovable.dev
